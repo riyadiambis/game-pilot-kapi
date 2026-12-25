@@ -1,0 +1,16 @@
+{
+  "name": "Pilot Kapi",
+  "short_name": "Pilot Kapi",
+  "lang": "id",
+  "start_url": "./",
+  "display": "fullscreen",
+  "background_color": "#0A2A80",
+  "theme_color": "#0A2A80",
+  "icons": [
+    {
+      "src": "ikon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
